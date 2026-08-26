@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.sqlite3
+*.log
+vault/
+*.wav
+*.mp3
+*.m4a
+.env
